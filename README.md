@@ -13,8 +13,8 @@ MATLAB scripts that reproduce the illustrative figures in the sensitivity analys
 |---|---|---|
 | `plot_pressure_strain.m` | Model curves | (A) Left ventricular pressure. (B) Strain. |
 | `plot_kernels.m` | Sensitivity kernels | (A) Kernels of MWI and TAMW. (B) Their difference, with its minimum and its value at aortic valve closure. Prints $\tau^*$, $k$, the minimum of the difference and its value at $\tau = 1$. |
-| `plot_perturbation.m` | Most discriminating perturbation, $\lvert\varphi\rvert \le 1$ | (A) Optimal perturbation $\operatorname{sign}(\omega)$ and its smooth approximations. (B) Baseline and perturbed strain. |
-| `plot_perturbation_L2.m` | Most discriminating perturbation, $\int_0^1 \varphi^2\,d\tau = 1$ | (A) $L^2$-optimal perturbation compared with $\operatorname{sign}(\omega)$. (B) Baseline and perturbed strain. |
+| `plot_perturbation.m` | Most discriminating perturbation, $\lvert\varphi\rvert \le 1$ | (A) Optimal perturbation $\{sign}(\omega)$ and its smooth approximations. (B) Baseline and perturbed strain. |
+| `plot_perturbation_L2.m` | Most discriminating perturbation, $\int_0^1 \varphi^2\,d\tau = 1$ | (A) $L^2$-optimal perturbation compared with $\{sign}(\omega)$. (B) Baseline and perturbed strain. |
 
 ## Model
 
@@ -44,7 +44,7 @@ $$
 
 In `plot_kernels.m` the difference is called `w`; in the perturbation scripts it is called `om`.
 
-**Optimal perturbations.** Under $\lvert\varphi\rvert \le 1$ the optimum is $\operatorname{sign}(\omega)$, approximated by the smooth family
+**Optimal perturbations.** Under $\lvert\varphi\rvert \le 1$ the optimum is $\{sign}(\omega)$, approximated by the smooth family
 
 $$
 \varphi_\kappa(\tau) = \frac{\tanh(\tau/\kappa)\,\tanh\big((\tau - \tau^*)/\kappa\big)}{\max_\tau\left|\tanh(\tau/\kappa)\,\tanh\big((\tau - \tau^*)/\kappa\big)\right|}
